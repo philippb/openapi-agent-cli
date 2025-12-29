@@ -103,6 +103,13 @@ Notes:
 
 See `docs/example-openapi.json` for a small OpenAPI 3 spec you can use for local testing.
 
+## Quality checks
+
+```bash
+npm run lint
+npm run test:smoke
+```
+
 ## Efficiency example (ClickUp OpenAPI)
 
 The ClickUp OpenAPI v2 spec is a good real-world example of why this tool exists.

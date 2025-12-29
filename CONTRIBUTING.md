@@ -16,6 +16,13 @@ npm install
 node bin/openapi-query list ./docs/example-openapi.json
 ```
 
+## Quality checks
+
+```bash
+npm run lint
+npm run test:smoke
+```
+
 ## Pull request checklist
 
 - Describe the problem and the rationale for the change.

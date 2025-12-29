@@ -14,5 +14,10 @@
   "dependencies": {
     "openapi-extract": "^1.3.0",
     "yaml": "^2.8.2"
+  },
+  "scripts": {
+    "lint": "node --check src/openapi-query.js",
+    "test:smoke": "node bin/openapi-query info ./docs/example-openapi.json",
+    "test": "npm run lint && npm run test:smoke"
   }
 }

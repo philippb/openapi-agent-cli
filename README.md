@@ -94,6 +94,16 @@ Notes:
 
 See `docs/example-openapi.json` for a small OpenAPI 3 spec you can use for local testing.
 
+## Efficiency example (ClickUp OpenAPI)
+
+The ClickUp OpenAPI v2 spec is a good real-world example of why this tool exists.
+
+- Raw spec size: 467,333 bytes (~456 KB) from `https://developer.clickup.com/openapi/clickup-api-v2-reference.json`
+- `openapi-query list` output size: 10,150 bytes (~9.9 KB)
+- Reduction: ~46x less data to read for a full endpoint overview
+
+This keeps context usage low while still giving you the endpoints and summaries you need to navigate the API.
+
 ## How it works
 
 The `endpoint` and `schema` commands resolve `$ref` values to produce a self-contained view of the data you actually need. This keeps outputs compact and context-friendly.

@@ -72,6 +72,15 @@ Marketplace install (Claude Code plugin marketplace):
 /plugin install openapi-query@openapi-query-skills
 ```
 
+## Codex Skill
+
+Codex CLI uses the same `SKILL.md` format. Install the skill by copying it into your Codex skills directory:
+
+```bash
+mkdir -p ~/.codex/skills
+cp -R skills/openapi-query ~/.codex/skills/openapi-query
+```
+
 ## Command reference
 
 ```

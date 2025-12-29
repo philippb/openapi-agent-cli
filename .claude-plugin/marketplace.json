@@ -1,0 +1,21 @@
+{
+  "name": "openapi-query-skills",
+  "owner": {
+    "name": "Philipp"
+  },
+  "metadata": {
+    "description": "OpenAPI query skill for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "openapi-query",
+      "description": "Query OpenAPI specs using the openapi-query CLI",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/openapi-query"
+      ]
+    }
+  ]
+}

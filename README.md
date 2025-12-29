@@ -47,6 +47,31 @@ openapi-query endpoint ./openapi.json /webhooks -m POST --response 200
 openapi-query schema ./openapi.json WebhookPayload
 ```
 
+## Claude Code Skill
+
+This repo includes a Claude Code skill at `skills/openapi-query`.
+
+Personal install (available across projects):
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R skills/openapi-query ~/.claude/skills/openapi-query
+```
+
+Project install (shared within a repo):
+
+```bash
+mkdir -p .claude/skills
+cp -R skills/openapi-query .claude/skills/openapi-query
+```
+
+Marketplace install (Claude Code plugin marketplace):
+
+```
+/plugin marketplace add <owner>/<repo>
+/plugin install openapi-query@openapi-query-skills
+```
+
 ## Command reference
 
 ```

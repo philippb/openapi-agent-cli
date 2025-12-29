@@ -119,4 +119,4 @@ The `endpoint` and `schema` commands resolve `$ref` values to produce a self-con
 
 ## License
 
-MIT
+Apache-2.0

@@ -2,7 +2,7 @@
   "name": "openapi-query",
   "version": "0.1.0",
   "description": "Context-efficient OpenAPI spec querying for LLMs",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "",
   "bin": {
     "openapi-query": "bin/openapi-query"
